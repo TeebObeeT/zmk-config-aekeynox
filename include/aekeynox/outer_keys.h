@@ -1,6 +1,6 @@
 // By default, use non-alpha keys on outer columns
 #ifndef USE_ALPHA_ON_OUTER_KEYS
-  #define LTOP  TAB
+  #define LTOP  LC(LS)
   #define LHOME ESCAPE
   #define RTOP  BACKSPACE
   #define RHOME ENTER
