@@ -123,7 +123,7 @@
 // hold-taps include the ones that don’t produce text when tapped.
 // Keep this value low if you press Enter or Escape by mistake too often.
 
- #define SHORT_TAPPING_TERM 150
+ #define SHORT_TAPPING_TERM 180
 
 // When tapping then holding the same tap-hold, if the delay between the two
 // key presses is lower than `QUICK_TAP`, the tap-hold will hold the tap action
@@ -164,7 +164,7 @@
 // Note: you may have to release and rehold the layer to drop modifiers you
 // no longer need.
 
-// #define ENABLE_MOD_HOLDS
+ #define ENABLE_MOD_HOLDS
 
 // Uncomment the following line to enable shift as a pinky HRM.
 // Useful for combined shortcuts, but NOT MEANT to type text!
