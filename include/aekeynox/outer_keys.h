@@ -1,7 +1,7 @@
 // By default, use non-alpha keys on outer columns
 #ifndef USE_ALPHA_ON_OUTER_KEYS
   #define LTOP  LC(LSHIFT)
-  #define LHOME RA(e)
+  #define LHOME RA(E)
   #define RTOP  C_SLEEP
   #define RHOME K_APP 
 
