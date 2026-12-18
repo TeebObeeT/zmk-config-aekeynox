@@ -2,8 +2,8 @@
 #ifndef USE_ALPHA_ON_OUTER_KEYS
   #define LTOP  LC(LSHIFT)
   #define LHOME RA(E)
-  #define RTOP  C_SLEEP
-  #define RHOME K_APP 
+  #define RTOP  LA(LEFT)
+  #define RHOME LA(RIGHT) 
 
 // QWERTY-intl users might want to customize this section to better match their main language.
 // Here's an example that should work well with Latin/Romance languages.
