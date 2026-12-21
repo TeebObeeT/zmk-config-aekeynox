@@ -102,6 +102,7 @@
       )>;
     };
 
+
     // 5. CalTee layer -- one-shot mods on the left hand, inverted T arrow cluster on the right hand
     //                 -- best used along with the NumRow layer
     //                 -- some keyboard shortcuts on the left hand are adjusted to the OS layout (Ergol here)
